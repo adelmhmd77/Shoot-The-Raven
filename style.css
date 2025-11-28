@@ -1,0 +1,16 @@
+body{
+    background: linear-gradient(to bottom, #101020, #1a1a2e, #252542, #1a1a2e, #101020);
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    cursor: crosshair;
+}
+canvas{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+#coloosionsCanvas{
+    opacity: 0;
+}
